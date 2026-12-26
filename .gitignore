@@ -1,0 +1,12 @@
+# Foundry
+cache/
+out/
+broadcast/
+lib/
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
